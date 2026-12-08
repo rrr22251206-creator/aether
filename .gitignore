@@ -1,0 +1,7 @@
+# CMake build tree and the Qt runtime copied beside the executable
+aether/build/
+
+# Local editor files
+*.user
+*.suo
+.vs/
